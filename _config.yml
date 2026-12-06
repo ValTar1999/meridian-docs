@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll) settings for the public guide repository.
+# tools/publish-docs.sh copies docs/guide/ into ValTar1999/meridian-docs.
+title: Meridian theme guide
+description: How to install, set up and use the Meridian HubSpot CMS theme.
+theme: jekyll-theme-primer
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
