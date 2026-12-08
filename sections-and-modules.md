@@ -82,6 +82,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Open menu label** *(text)* — Accessible name for the mobile menu button.
 - **Close menu label** *(text)* — Accessible name for the drawer close button.
 - **Submenu label prefix** *(text)* — Prefix for submenu toggle buttons, e.g. “Show submenu for Services”.
+- **Background** *(choice, Paper / Tone; Style tab)* — Paper = page background. Tone = the quiet warm surface used for tone sections. Both keep dark text and the dark logo.
 
 ### Footer
 
@@ -111,6 +112,7 @@ Part of the global header or footer; edit it there, not on a page.
   - **Text** *(text)*
   - **Link** *(link)*
 - **Disclaimer** *(rich text)* — Small print under the bottom bar: regulatory disclosures, registration details. Leave empty to hide.
+- **Background** *(choice, Ink / Accent band; Style tab)* — Ink = the dark ink band. Accent band = the deep accent colour used for band sections. Both use light text and the light logo.
 
 ### Meridian menu
 
@@ -164,6 +166,8 @@ Part of the global header or footer; edit it there, not on a page.
 - **Secondary link** *(link)* — Where the secondary text link goes. The link is hidden when its text or URL is empty.
 - **Image** *(image)* — Optional. Shown across the full width below the text, cropped to a wide 21:9 frame — not as a background. A wide landscape photo works best; clear it to show the hero as text only.
 - **Image caption** *(text)* — Optional small caption under the image.
+- **Padding top** *(on/off, Style tab)* — On: space between the header and the hero heading. Off: the heading sits close under the header.
+- **Padding bottom** *(on/off, Style tab)* — Desktop 100px, mobile 50px. Turn off to remove bottom spacing.
 
 ### Image + text
 
@@ -382,7 +386,8 @@ Part of the global header or footer; edit it there, not on a page.
 - **Secondary button link** *(link)* — Destination for the secondary button.
 - **Layout** *(choice, Phrase (one large link) / Stacked / Split (copy | buttons))* — Phrase: the heading becomes one large link to the primary action, across the full width on paper; the buttons and Surface are not used. Stacked and Split show the buttons.
 - **Surface** *(choice, Ink / Paper; Style tab)* — Ink: dark band with a light button. Paper: light band with the ink button. Keep one ink section between paper ones. Not used by the Phrase layout, which is always on paper.
-- Also: **Padding top** and **Padding bottom**, as described under [Shared fields](#shared-fields).
+- **Padding top** *(on/off, Style tab)* — Outer section spacing above the banner. Desktop 100px, mobile 50px.
+- **Padding bottom** *(on/off, Style tab)* — Outer section spacing below the banner. Desktop 100px, mobile 50px.
 
 ### Contact band
 
@@ -426,7 +431,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Features** *(text, repeatable)* — One item per line, separated by hairlines.
 - **Price** *(text)* — Price as displayed, including currency, e.g. $29.
 - **Price timeframe** *(text)* — Billing period shown after the price, e.g. / mo; leave empty to hide.
-- **Featured** *(on/off)* — Marks the recommended plan: an accent-coloured label above the card and a 2px accent line on top. Use on one card.
+- **Featured** *(on/off, Style tab)* — Marks the recommended plan: an accent-coloured label above the card and a 2px accent line on top. Use on one card.
 - **Featured label** *(text)* — Text of the accent label above a featured card.
 - **Button text** *(text)* — Label of the card's call-to-action button.
 - **Button target** *(choice, Use a payment link / Other)* — Use a HubSpot payment link (opens checkout), or link the button to any page.
@@ -450,9 +455,9 @@ Part of the global header or footer; edit it there, not on a page.
 
 ### Meridian post list
 
-- **Show thumbnails** *(on/off)* — Show the featured image as a small 3:2 thumbnail on the right. Rows without an image keep the same layout.
+- **Show thumbnails** *(on/off, Style tab)* — Show the featured image as a small 3:2 thumbnail on the right. Rows without an image keep the same layout.
 - **Show authors** *(on/off)* — Show the author name under the summary.
-- **Feature the first post** *(on/off)* — On the first page, show the newest post larger, with its image on half the width.
+- **Feature the first post** *(on/off, Style tab)* — On the first page, show the newest post larger, with its image on half the width.
 - **Show tag filter** *(on/off)* — Show the blog's tags as text links above the list. The current tag is underlined.
 - **All posts label** *(text)* — First link of the tag filter, back to every post.
 - **Newer posts label** *(text)* — Pagination link to the previous (newer) page.

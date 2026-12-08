@@ -52,6 +52,7 @@ these three automatically, so the whole site follows your brand.
 | **Type scale preset** | Editorial | **Editorial** is the full scale (display headings up to 80px). **Compact** sets display, H1 and H2 at 0.85× for denser pages. |
 | **Display weight** | Light | Weight of the hero heading, page titles and the closing phrase. **Light** (300) loads one more cut of a Google heading font; other fonts use regular. |
 | **Links → Color / Hover color** | empty | Override the link colours. Empty follows the preset. |
+| **Headings → H1 font … H6 font** | Heading font (H6: Interface font) | A typeface per heading level, for example a sans for H3 card titles while H1 and H2 stay serif. Each level follows its base font until you pick another. Sizes and weights still come from the type scale. |
 
 ## Layout
 
@@ -107,6 +108,9 @@ Applies to every HubSpot form on the site. Empty settings follow the preset.
 | **Field border** | The hairline colour |
 | **Field background** | Transparent |
 | **Field text** | Ink |
+| **Button background** | The Buttons settings (ink fill) |
+| **Button text** | The Buttons settings (paper text), also on hover |
+| **Button hover background** | A slightly lighter shade of the button background |
 
 Two-column form rows (set in the HubSpot form editor) show side by side on desktop and stack
 on phones.
