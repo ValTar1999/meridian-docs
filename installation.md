@@ -52,7 +52,7 @@ publish.
 2. Choose Meridian and one of its templates. Each template starts with a sensible set of
    sections (see [Templates](templates.md)).
 3. Replace the placeholder text and images. Add, reorder or remove sections as you need:
-   the **Sections** tab in the editor lists all 22 Meridian sections.
+   the **Sections** tab in the editor lists all Meridian sections.
 
 The demo content describes a fictional London accounting firm. Replace all of it, including
 names, figures, quotes and photos, before going live.

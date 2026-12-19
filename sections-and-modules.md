@@ -15,7 +15,7 @@ All 22 sections are in the editor's **Sections** tab.
 | Contact band | [Contact band](#contact-band) | Home, About, Services, Contact, Landing page |
 | CTA banner | [CTA banner](#cta-banner) | Home, Services |
 | Goal grid | [Goal grid](#goal-grid) | — |
-| Hero | [Hero](#hero) | Home, Landing page |
+| Hero | [Hero](#hero) | Home (Landing page uses the Hero module directly) |
 | How we work | [Process](#process) | Home, Services |
 | Image + text | [Image + text](#image--text) | About, Services (as the page title) |
 | Industries | [Industries](#industries) | Landing page |
@@ -52,7 +52,8 @@ Most section modules have these:
 - **Background** *(Paper / Tone / Band)*: **Paper** is the page background. **Tone** is a quiet
   tinted panel. **Band** is a deep accent band with light text; use one per page.
 - **Padding top** and **Padding bottom** *(Style tab)*: the space above and below the section,
-  100px on desktop and 50px on phones. Turn one off to butt two sections together.
+  set by **Layout → Section spacing** in theme settings (100px on desktop and 50px on phones at
+  the default). Turn one off to butt two sections together.
 
 Fields described as *repeatable* are lists: add, remove and drag items to reorder them.
 
@@ -72,7 +73,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Max levels** *(number)* — How deep the menu tree expands. 2 is typical for a header; 3 for a dense professional sitemap.
 - **Show CTA** *(on/off)* — Adds a button slot after the nav (and inside the mobile drawer). Turn off for a nav-only header.
 - **CTA text** *(text)* — Label of the header link or button.
-- **CTA link** *(link)* — Where the header CTA goes. Point this at a contact, meeting, or landing page.
+- **CTA link** *(link)* — Where the header CTA goes. Point this at a contact or meeting page.
 - **Call to action style** *(choice, Text link / Small button)* — Text link: underlined, quiet. Small button: a compact ink button.
 - **Show search** *(on/off)* — A search icon that opens a search field. Results use the theme's search results page.
 - **Search label** *(text)* — Screen-reader name of the search icon and the field placeholder.
@@ -93,7 +94,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Show wordmark row** *(on/off)* — A large wordmark over a full-width rule at the top of the footer: the logo, or the logo's alt text set in the heading font when there is no logo. Off: the logo sits in the first column.
 - **Tagline** *(text)* — One line under the wordmark. Leave empty to hide.
 - **Email** *(text)* — Underlined accent link under the logo.
-- **Social links** *(group, repeatable)* — Social icons shown in the footer (up to 8); remove all to hide them.
+- **Social links** *(group, repeatable)* — Social icons shown in the footer (up to 8). Add your profile URL to each; a network without a URL is hidden.
   - **Network** *(choice, Instagram / WhatsApp / Facebook / LinkedIn / X / YouTube)* — Icon style for this social item.
   - **Link** *(link)* — Profile URL. Opens in a new tab by default.
   - **Accessible name** *(text)* — Screen-reader name for the icon link (required).
@@ -408,7 +409,7 @@ Part of the global header or footer; edit it there, not on a page.
 
 - **Label** *(text)* — Small uppercase label in the left margin. Leave empty to hide.
 - **Heading** *(text)* — Optional section title above the plans.
-- **Heading level** *(choice, H2 / H1 (page title))* — Use H1 when this section is the top of a Pricing page.
+- **Heading level** *(choice, H2 / H1 (page title))* — Use H1 when this section is the top of the page.
 - **Intro** *(text)* — Optional supporting line under the heading.
 - **Plans** *(group, repeatable)* — One column per plan. Mark one plan as Featured.
   - **Plan name** *(text)* — Short plan name, shown as a small label at the top of the column.
@@ -482,4 +483,3 @@ Global module in the blog templates. In the blog listing or post editor click it
 - **Author label** *(text)* — Label above the author's name on an author page. Leave empty for "Author".
 - **Topic label** *(text)* — Label above the tag name on a tag page. Leave empty for "Topic".
 - **Author box label** *(text)* — Read aloud by screen readers for the author box under each post; not shown on the page. Leave empty for "About the author".
-

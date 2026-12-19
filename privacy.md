@@ -3,8 +3,8 @@
 Last updated: 19 December 2026
 
 This policy explains what personal data Vladislav Țărnă, trading as Meridian Themes
-("we", "us"), handles in connection with the Meridian HubSpot CMS theme (the "Theme") and
-this documentation site. Contact: www.vladtarna25@gmail.com.
+("we", "us"), handles in connection with the Meridian HubSpot CMS themes, Meridian Pro and the
+free Meridian Lite (each "the Theme"), and this documentation site. Contact: www.vladtarna25@gmail.com.
 
 ## The Theme collects nothing for us
 
@@ -19,7 +19,7 @@ responsible for their data, not us.
 | Data | Where it comes from | Why we use it | How long we keep it |
 |---|---|---|---|
 | Your name, email address and HubSpot account ID | HubSpot, when you install or buy the Theme | To provide the licence, updates and support | As long as you use the Theme, then up to 2 years |
-| Order and payment details (amount, date, order ID; never full card numbers) | Our payment provider (PayPal) | To process payments and refunds, and for tax and accounting records | As long as Moldovan tax and accounting law requires |
+| Order and payment details (amount, date, order ID; never full card numbers); none for the free Meridian Lite | Our payment provider (PayPal) | To process payments and refunds, and for tax and accounting records | As long as Moldovan tax and accounting law requires |
 | Anything you send us by email (name, email address, account ID, screenshots, page links) | You | To answer your question or fix the problem | Up to 2 years after the conversation ends |
 
 We do not sell your data, use it for advertising, or send marketing emails unless you ask
@@ -31,7 +31,7 @@ you for licence, updates and support; legal obligation for tax and accounting re
 ## Who else processes it
 
 - **HubSpot** runs the Template Marketplace and your account: [HubSpot Privacy Policy](https://legal.hubspot.com/privacy-policy).
-- **PayPal** processes payments: [PayPal Privacy Statement](https://www.paypal.com/webapps/mpp/ua/privacy-full).
+- **PayPal** processes payments for Meridian Pro (Meridian Lite is free): [PayPal Privacy Statement](https://www.paypal.com/webapps/mpp/ua/privacy-full).
 - **Google** (Gmail) hosts our support email.
 - **GitHub** hosts this documentation site and may log visitors' IP addresses for security:
   [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).

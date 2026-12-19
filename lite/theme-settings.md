@@ -1,6 +1,6 @@
 # Theme settings
 
-Open **Settings → Website → Themes → Meridian → Edit theme settings**. Every setting below
+Open **Settings → Website → Themes → Meridian Lite → Edit theme settings**. Every setting below
 applies to the whole site. Leave a setting empty to keep the theme default.
 
 ## Branding
@@ -49,7 +49,7 @@ these three automatically, so the whole site follows your brand.
 | **Heading font** | Newsreader 400 | Headings and display text. Size, not weight, carries the hierarchy. |
 | **Body font** | Newsreader 400, 18px | Reading text, with 1.65 line height and about 68 characters per line. |
 | **Interface font** | Inter 500 | Navigation, buttons, form fields and small labels. |
-| **Type scale preset** | Editorial | **Editorial** is the full scale (display headings up to 80px). **Compact** sets display, H1 and H2 at 0.85× for denser pages. |
+| **Type scale preset** | Editorial | **Editorial** is the full scale (display headings up to 120px). **Compact** sets display, H1 and H2 at 0.85× for denser pages. |
 | **Display weight** | Light | Weight of the hero heading, page titles and the closing phrase. **Light** (300) loads one more cut of a Google heading font; other fonts use regular. |
 | **Links → Color / Hover color** | empty | Override the link colours. Empty follows the preset. |
 | **Headings → H1 font … H6 font** | Heading font (H6: Interface font) | A typeface per heading level, for example a sans for H3 card titles while H1 and H2 stay serif. Each level follows its base font until you pick another. Sizes and weights still come from the type scale. |
@@ -92,7 +92,7 @@ preset (ink fill, paper text) so the text on a button can never become unreadabl
 |---|---|---|
 | **Style** | Solid | **Solid**: ink fill. **Outline**: 1px ink line. **Ghost**: no fill or line. **Text link**: underlined text. |
 | **Size** | Medium | Minimum height of every button: Small 40px, Medium 48px, Large 56px. Outline, ghost and text buttons also get the padding (10×20, 14×28, 18×36px); solid buttons with the arrow keep their pill padding. |
-| **Hover** | Darken | **Darken**: the fill shifts slightly. **Invert**: a solid button turns into an outline. **Lift** behaves like Darken (no movement or shadow in this design). |
+| **Hover** | Darken | **Darken**: the fill shifts slightly. **Invert**: a solid button turns into an outline. |
 | **Border** | width 0 | Border for solid buttons. |
 
 ## Forms
