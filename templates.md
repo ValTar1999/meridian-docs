@@ -19,7 +19,9 @@ that order. They are a starting point: reorder, remove or add sections freely in
 ### Blog listing
 
 - The heading is the blog's public title (set in the blog settings). On a tag page it is the tag
-  name, and on an author page it is the author's name and bio.
+  name, and on an author page it is the author's name and bio. The small label above it reads
+  "Blog", "Topic" or "Author"; change the words in the global **Blog labels** module (click it
+  under **Static modules**, then **Open in global content editor**).
 - The **Meridian post list** module controls the list: thumbnails, author names, a larger
   featured first post, and a tag filter above the list. See
   [Sections and modules → Meridian post list](sections-and-modules.md#meridian-post-list).
@@ -27,8 +29,9 @@ that order. They are a starting point: reorder, remove or add sections freely in
 
 ### Blog post
 
-The article shows the title, author, publish date, reading time, tags, the featured image and
-the post body. Up to three related posts follow under **Read on**. HubSpot blog comments
+The article shows the title, author, publish date, reading time, tags and the post body, with
+an author box at the end. The featured image is used in the post list and when the post is
+shared; it is not repeated above the text. Up to three related posts follow under **Read on**. The words "Related", "Read on" and "min read" are fields of the global **Related posts** module: open any post in the editor, click **Related posts** under **Static modules**, then **Open in global content editor**, edit, and **Publish**. It is global content, so one change applies to every post at once. HubSpot blog comments
 appear when comments are turned on in the blog settings.
 
 Blog comments load an extra HubSpot script that slows the page on phones. If you don't use

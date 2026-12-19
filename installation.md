@@ -16,8 +16,8 @@ Open **Settings → Website → Themes**, pick Meridian and click **Edit theme s
 1. **Branding → Color preset.** Pick one of the five presets, or **Custom** to enter your own
    accent, ink (text) and paper (background) colours. See
    [Theme settings → Branding](theme-settings.md#branding).
-2. **Branding → Logo (dark)** for light backgrounds, and **Logo (light)** for the dark footer
-   and the transparent header. If you set a primary logo in your account's brand kit,
+2. **Branding → Logo (dark)** for light backgrounds, and **Logo (light)** for the dark footer.
+   If you set a primary logo in your account's brand kit,
    Meridian uses it automatically.
 3. **Branding → Favicon** and **Default share image** (1200×630, used when a page has no
    featured image).
@@ -37,8 +37,8 @@ Open any page in the editor, click the header (or footer) and choose to edit the
 content. Changes apply to every page.
 
 - **Header:** logo or wordmark, menu, an optional call-to-action link or button and an optional
-  search icon. The layout (five options), sticky behaviour and transparent-over-hero option
-  are in theme settings under **Header**.
+  search icon. The layout (five options) and sticky behaviour are in theme settings under
+  **Header**.
 - **Footer:** email, social links, office addresses, an optional newsletter form, copyright
   line, legal links and small-print disclaimer. The layout (three options) is in theme
   settings under **Footer**.
@@ -52,7 +52,7 @@ publish.
 2. Choose Meridian and one of its templates. Each template starts with a sensible set of
    sections (see [Templates](templates.md)).
 3. Replace the placeholder text and images. Add, reorder or remove sections as you need:
-   the **Sections** tab in the editor lists all 23 Meridian sections.
+   the **Sections** tab in the editor lists all 22 Meridian sections.
 
 The demo content describes a fictional London accounting firm. Replace all of it, including
 names, figures, quotes and photos, before going live.
@@ -62,7 +62,7 @@ names, figures, quotes and photos, before going live.
 Meridian styles HubSpot forms; it does not ship its own. Create your forms in
 **Marketing → Forms**, then choose them in:
 
-- the **Contact band** module (Home, About, Services and Contact templates), and
+- the **Contact band** module (Home, About, Services, Contact and Landing page templates), and
 - the footer's **Newsletter form** (a form with a single email field reads best).
 
 Until a form is chosen, the Contact band shows a note in the editor reminding you to pick one.

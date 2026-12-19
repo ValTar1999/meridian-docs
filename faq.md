@@ -6,7 +6,8 @@
 
 Use the section's **Background** field: **Paper**, **Tone** (a quiet tinted panel) or **Band**
 (a deep accent band with light text). Rich text+ offers Paper, Sunk and Accent wash, and the
-CTA banner offers Ink or Paper. Modules deliberately have no free colour pickers. Every colour
+CTA banner offers Ink or Paper, and the Contact band's **Surface** offers Paper or Paper, sunk. Apart from
+the **Meridian menu** module, modules deliberately have no free colour pickers. Every colour
 comes from the theme's colour preset, so text stays readable and the site stays consistent.
 To change the colours everywhere, change the preset or use **Custom** in
 [theme settings](theme-settings.md#branding).
@@ -24,11 +25,6 @@ The footer is always a dark band. Upload a light or white version of your logo t
 **Theme settings → Branding → Logo (light)** or to the footer's own **Logo** field.
 Alternatively, type your firm's name into the footer's **Wordmark text** and it is set in
 the heading font instead of an image.
-
-### How do I make the header sit over the hero image?
-
-Turn on **Theme settings → Header → Transparent on hero** and upload a **Logo (light)**. The
-header then overlays the hero on pages that open with one.
 
 ### Can I use my own fonts?
 
@@ -75,10 +71,23 @@ see the final numbers straight away.
 
 ### Some text is in English and I can't find it in the editor
 
-Nearly all visible text lives in module fields. A few short labels are part of the templates:
-the "Skip to main content" link for keyboard users, the "min read" note and the "Read on" heading
-on blog posts, and the titles of the system pages. Change them in a
-[child theme](#how-do-i-add-my-own-code).
+Nearly all visible text lives in module fields:
+
+- **"Skip to main content"**, the link keyboard users see first: **Header → Skip link text**
+  (in the global header). The landing page and the membership pages have no header and keep
+  the English text.
+- **"Related", "Read on" and "min read"** on blog posts: the global **Related posts** module. In the
+  post editor, click **Related posts** under **Static modules**, then **Open in global content
+  editor**. One change applies to every post.
+- **"Blog", "Author" and "Topic"** above the blog title, and the screen-reader label of the author
+  box under posts: the global **Blog labels** module, opened the same way from the blog listing
+  or a post. The screen-reader labels of the tag filter and the page links are fields of the
+  **Meridian post list** module.
+- **System pages** (404, 500, password, membership): the heading and text are rich text you
+  edit on each system page. The membership form labels ("Email", "Password") come from
+  HubSpot's own tags, and the browser tab titles of system pages are fixed in the templates
+  (used when the page has no title of its own); change either in a
+  [child theme](#how-do-i-add-my-own-code).
 
 ## Pages and settings
 

@@ -1,6 +1,6 @@
-# Meridian — user guide
+# Meridian Pro — user guide
 
-Meridian is a HubSpot CMS theme for professional-services firms: accountants, financial
+Meridian Pro is a HubSpot CMS theme for professional-services firms: accountants, financial
 advisers, consultancies and law practices. It is quiet and editorial: serif headings, a calm
 paper background, generous margins and one accent colour.
 
@@ -16,6 +16,9 @@ Live demo: https://149104553.hs-sites-eu1.com/
 4. [Sections and modules](sections-and-modules.md): every ready-made section and every
    module with its fields.
 5. [Questions and troubleshooting](faq.md).
+6. [Meridian Lite and Meridian Pro](free-vs-pro.md): what the free edition includes and what
+   Pro adds.
+7. [Terms of Service](terms.md) (licence, support and refunds) and [Privacy Policy](privacy.md).
 
 ## What is in the theme
 
@@ -23,8 +26,8 @@ Live demo: https://149104553.hs-sites-eu1.com/
 |---|---|
 | Page templates | Home, About, Services, Pricing, Contact, Landing page, Blog listing, Blog post |
 | System templates | 404, 500, search results, password prompt, membership login, register and password reset, subscription preferences and confirmation, backup unsubscribe |
-| Sections | 23 ready-made sections you can add from the editor's **Sections** tab |
-| Modules | 28 modules, including header, footer, hero, cards, process, stats, testimonials, team grid, timeline, pricing table, publications, FAQ and contact band |
+| Sections | 22 ready-made sections you can add from the editor's **Sections** tab |
+| Modules | 30 modules, including header, footer, hero, cards, process, stats, testimonials, team grid, timeline, pricing table, publications, FAQ and contact band |
 | Colour presets | Claret, Navy ledger, Forest ledger, Graphite, Oxide, or your own colours |
 | Header layouts | 5 |
 | Footer layouts | 3 |
@@ -35,9 +38,9 @@ Live demo: https://149104553.hs-sites-eu1.com/
   place. You can reorder, duplicate, hide or delete them, and add more from the
   **Sections** tab in the page editor.
 - **Look lives in theme settings.** Colours, fonts, spacing, corner radius, buttons and
-  forms are set once for the whole site under **Edit theme settings**. Modules never ask you
-  to pick colours; they offer a few named options instead (for example a Paper, Tone or Band
-  background).
+  forms are set once for the whole site under **Edit theme settings**. Modules offer a few named
+  options instead of colour pickers (for example a Paper, Tone or Band background). The one
+  exception is the **Meridian menu** module, which keeps HubSpot's menu colour fields.
 - **Header and footer are global.** Edit them once and every page that uses them updates.
 
 ## Support

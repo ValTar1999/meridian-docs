@@ -6,7 +6,7 @@ Add a section from the **Sections** tab in the page editor, then edit its module
 
 ## Sections
 
-All 23 sections are in the editor's **Sections** tab.
+All 22 sections are in the editor's **Sections** tab.
 
 | Section | Module inside | Used in templates |
 |---|---|---|
@@ -20,7 +20,6 @@ All 23 sections are in the editor's **Sections** tab.
 | Image + text | [Image + text](#image--text) | About, Services (as the page title) |
 | Industries | [Industries](#industries) | Landing page |
 | Logo bar | [Logo bar](#logo-bar) | Services |
-| Multi-column content | HubSpot image and rich text modules | — |
 | Pricing | [Pricing card](#pricing-card) ×3 with HubSpot payment links | — |
 | Pricing table | [Pricing table](#pricing-table) | Services, Pricing |
 | Publications | [Publications](#publications) | Home |
@@ -65,7 +64,7 @@ Fields are listed as they appear in the editor.
 
 Part of the global header or footer; edit it there, not on a page.
 
-- **Logo** *(image)* — Header mark. Inherits the account logo. Use a dark version for light bars; the light brand logo is used when Transparent on hero is on.
+- **Logo** *(image)* — Header mark. Inherits the account logo. Use a dark version: the header bar is always light.
 - **Wordmark text** *(text)* — Your firm's name set in the display serif in place of the logo. Clear it to show the logo image instead.
 - **Home link label** *(text)* — Screen-reader name for the logo link, used only when the logo has no alt text. Not shown visually.
 - **Organization name** *(text)* — Your company name for search engines (schema.org Organization markup on every page with this header). Leave empty to skip the markup.
@@ -77,6 +76,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Call to action style** *(choice, Text link / Small button)* — Text link: underlined, quiet. Small button: a compact ink button.
 - **Show search** *(on/off)* — A search icon that opens a search field. Results use the theme's search results page.
 - **Search label** *(text)* — Screen-reader name of the search icon and the field placeholder.
+- **Skip link text** *(text)* — First link on every page: hidden until a keyboard user presses Tab, then jumps past the header to the content. Read by screen readers.
 - **Navigation label** *(text)* — Accessible name for the primary nav. Screen readers announce this; it is not shown visually.
 - **Mobile menu title** *(text)* — Visible heading at the top of the mobile menu panel.
 - **Open menu label** *(text)* — Accessible name for the mobile menu button.
@@ -146,7 +146,7 @@ Part of the global header or footer; edit it there, not on a page.
 ### Meridian button
 
 - **Button text** *(text)* — Text shown on the button; keep it short (1-3 words).
-- **Button link** *(link)* — Where the button goes: a page, URL, file, email address or CTA.
+- **Button link** *(link)* — Where the button goes: a page, URL, file, email address or CTA. With no link the button shows only in the editor, not on the live page.
 - **Style** *(choice, Solid / Outline / Round)* — Solid: a filled button. Outline: a 1px line. Round: a large 280px circle for one standout call to action.
 - **Show arrow** *(on/off)* — Arrow (→) after the label. On the round CTA it appears on hover.
 - **Styles** *(group, Style tab)* — Visual settings for this button.
@@ -435,7 +435,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Featured label** *(text)* — Text of the accent label above a featured card.
 - **Button text** *(text)* — Label of the card's call-to-action button.
 - **Button target** *(choice, Use a payment link / Other)* — Use a HubSpot payment link (opens checkout), or link the button to any page.
-- **Button link** *(link)* — Page or URL the button opens when Button target is Other.
+- **Button link** *(link)* — Page or URL the button opens when Button target is Other. With no link the button shows only in the editor, not on the live page.
 - **Payment link** *(payment link)* — HubSpot payment link used for checkout; required when Button target is a payment link.
 - **Checkout behavior** *(choice, Open in a new tab / Sliding overlay)* — Open checkout in a new tab or in a sliding overlay on the same page.
 - **Default text** *(group)* — Screen-reader and button labels used by the checkout overlay.
@@ -460,7 +460,26 @@ Part of the global header or footer; edit it there, not on a page.
 - **Feature the first post** *(on/off, Style tab)* — On the first page, show the newest post larger, with its image on half the width.
 - **Show tag filter** *(on/off)* — Show the blog's tags as text links above the list. The current tag is underlined.
 - **All posts label** *(text)* — First link of the tag filter, back to every post.
+- **Tag filter label** *(text)* — Read aloud by screen readers for the tag filter; not shown on the page.
 - **Newer posts label** *(text)* — Pagination link to the previous (newer) page.
 - **Older posts label** *(text)* — Pagination link to the next (older) page.
+- **Pagination label** *(text)* — Read aloud by screen readers for the page links; not shown on the page.
 - **Empty message** *(text)* — Shown when the listing has no posts.
+
+### Related posts
+
+Global module in the blog post template. In the post editor click it under **Static modules**, then **Open in global content editor**; one change applies to every post.
+
+- **Label** *(text)* — Small uppercase label above the related posts under each blog post.
+- **Heading** *(text)* — Heading of the related posts block: up to three newer posts that share the post's first tag.
+- **Reading time text** *(text)* — Follows the minutes in the post's byline, e.g. 4 min read. Leave empty to hide the reading time.
+
+### Blog labels
+
+Global module in the blog templates. In the blog listing or post editor click it under **Static modules**, then **Open in global content editor**; one change applies to the whole blog.
+
+- **Blog label** *(text)* — Small uppercase label above the title of the blog's main page. Leave empty for "Blog".
+- **Author label** *(text)* — Label above the author's name on an author page. Leave empty for "Author".
+- **Topic label** *(text)* — Label above the tag name on a tag page. Leave empty for "Topic".
+- **Author box label** *(text)* — Read aloud by screen readers for the author box under each post; not shown on the page. Leave empty for "About the author".
 
