@@ -3,7 +3,7 @@
 Last updated: 19 December 2026
 
 These terms apply when you install or buy the Meridian HubSpot CMS theme (the "Theme") from
-the HubSpot Template Marketplace. The Theme is provided by Vladislav Tarna, trading as
+the HubSpot Template Marketplace. The Theme is provided by Vladislav Țărnă, trading as
 Meridian Themes ("we", "us"). Contact: www.vladtarna25@gmail.com.
 
 By installing the Theme you agree to these terms, to the

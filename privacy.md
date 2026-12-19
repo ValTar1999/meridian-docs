@@ -2,7 +2,7 @@
 
 Last updated: 19 December 2026
 
-This policy explains what personal data Vladislav Tarna, trading as Meridian Themes
+This policy explains what personal data Vladislav Țărnă, trading as Meridian Themes
 ("we", "us"), handles in connection with the Meridian HubSpot CMS theme (the "Theme") and
 this documentation site. Contact: www.vladtarna25@gmail.com.
 
