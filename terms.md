@@ -2,9 +2,9 @@
 
 Last updated: 19 December 2026
 
-These terms apply when you install or buy the Meridian HubSpot CMS theme (the "Theme") from
-the HubSpot Template Marketplace. The Theme is provided by Vladislav Țărnă, trading as
-Meridian Themes ("we", "us"). Contact: www.vladtarna25@gmail.com.
+These terms apply when you install or buy a Meridian HubSpot CMS theme, Meridian Pro or the
+free Meridian Lite (each "the Theme"), from the HubSpot Template Marketplace. The Theme is
+provided by Vladislav Țărnă, trading as Meridian Themes ("we", "us"). Contact: www.vladtarna25@gmail.com.
 
 By installing the Theme you agree to these terms, to the
 [licence agreement](#licence) included with the Theme, and to HubSpot's own Template
@@ -20,6 +20,9 @@ Marketplace terms, which also apply to every purchase and installation.
 - Email support, as described in section 3.
 
 ## 2. Price and payment
+
+Meridian Lite is free: nothing is charged, so this section and section 4 (Refunds) do not apply
+to it. Everything else in these terms does.
 
 The price is shown on the Theme's marketplace listing. Payment is taken by our payment
 provider (PayPal) at checkout inside HubSpot. We do not see or store your card
