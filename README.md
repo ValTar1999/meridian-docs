@@ -4,7 +4,7 @@ Meridian Pro is a HubSpot CMS theme for professional-services firms: accountants
 advisers, consultancies and law practices. It is quiet and editorial: serif headings, a calm
 paper background, generous margins and one accent colour.
 
-Live demo: https://149104553.hs-sites-eu1.com/
+Live demo: https://pro.meridianthemes.com/
 
 ## Contents
 

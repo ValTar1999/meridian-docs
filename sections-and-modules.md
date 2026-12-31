@@ -11,9 +11,9 @@ All 22 sections are in the editor's **Sections** tab.
 | Section | Module inside | Used in templates |
 |---|---|---|
 | About intro | [About intro](#about-intro) | About |
-| Accordion / FAQ | [Accordion / FAQ](#accordion--faq) | Services |
+| Accordion | [Accordion](#accordion) | Services |
 | Contact band | [Contact band](#contact-band) | Home, About, Services, Contact, Landing page |
-| CTA banner | [CTA banner](#cta-banner) | Home, Services |
+| Call to action | [Call to action](#call-to-action) | Home, Services |
 | Goal grid | [Goal grid](#goal-grid) | — |
 | Hero | [Hero](#hero) | Home (Landing page uses the Hero module directly) |
 | How we work | [Process](#process) | Home, Services |
@@ -40,7 +40,7 @@ All 22 sections are in the editor's **Sections** tab.
   table has one too.
 - **One Band per page.** The Band background is a deep accent panel; used once, it gives the
   page a single strong moment. Tone is the quiet alternative and can repeat.
-- **Alternate surfaces.** Paper, Tone and Band (and the CTA banner's Ink surface) read best
+- **Alternate surfaces.** Paper, Tone and Band (and the Call to action's Ink surface) read best
   when neighbouring sections differ.
 
 ## Shared fields
@@ -65,11 +65,11 @@ Fields are listed as they appear in the editor.
 
 Part of the global header or footer; edit it there, not on a page.
 
-- **Logo** *(image)* — Header mark. Inherits the account logo. Use a dark version: the header bar is always light.
+- **Logo** *(image)* — Header logo. Use a dark version: the header bar is always light. Leave empty for the logo from Theme settings → Header or Branding, then the logo in your brand kit.
 - **Wordmark text** *(text)* — Your firm's name set in the display serif in place of the logo. Clear it to show the logo image instead.
-- **Home link label** *(text)* — Screen-reader name for the logo link, used only when the logo has no alt text. Not shown visually.
+- **Home link label** *(text)* — Screen-reader name for the logo link, used only when no alt text or company name is available. Not shown visually.
 - **Organization name** *(text)* — Your company name for search engines (schema.org Organization markup on every page with this header). Leave empty to skip the markup.
-- **Menu** *(menu)* — HubSpot navigation menu. Edit items under Settings → Website → Navigation.
+- **Menu** *(menu)* — HubSpot navigation menu. Edit items under Settings → Content → Navigation menus.
 - **Max levels** *(number)* — How deep the menu tree expands. 2 is typical for a header; 3 for a dense professional sitemap.
 - **Show CTA** *(on/off)* — Adds a button slot after the nav (and inside the mobile drawer). Turn off for a nav-only header.
 - **CTA text** *(text)* — Label of the header link or button.
@@ -89,9 +89,9 @@ Part of the global header or footer; edit it there, not on a page.
 
 Part of the global header or footer; edit it there, not on a page.
 
-- **Logo** *(image)* — Footer logo. The footer is dark, so use a light version of your logo. Empty: the light logo from theme settings.
+- **Logo** *(image)* — Footer logo. The footer is dark, so use a light version of your logo. Leave empty for the logo from Theme settings → Footer, or Branding → Logo (light).
 - **Wordmark text** *(text)* — Your firm's name set in the display serif in place of the logo, in the wordmark row (or the first column when the row is off). Clear it to show the logo image.
-- **Show wordmark row** *(on/off)* — A large wordmark over a full-width rule at the top of the footer: the logo, or the logo's alt text set in the heading font when there is no logo. Off: the logo sits in the first column.
+- **Show wordmark row** *(on/off)* — A large wordmark over a full-width rule at the top of the footer: the wordmark text, or the logo when the text is empty. Off: it sits in the first column.
 - **Tagline** *(text)* — One line under the wordmark. Leave empty to hide.
 - **Email** *(text)* — Underlined accent link under the logo.
 - **Social links** *(group, repeatable)* — Social icons shown in the footer (up to 8). Add your profile URL to each; a network without a URL is hidden.
@@ -110,14 +110,14 @@ Part of the global header or footer; edit it there, not on a page.
 - **Newsletter form** *(HubSpot form)* — A HubSpot form with a single email field reads best.
 - **Copyright line** *(text)* — Shown after © and the current year, which are added automatically.
 - **Legal links** *(group, repeatable)* — Links in the bottom bar, e.g. Privacy, Terms, Cookies.
-  - **Text** *(text)*
-  - **Link** *(link)*
+  - **Text** *(text)* — Link label, e.g. Privacy.
+  - **Link** *(link)* — The page this label opens. Create the page first: /privacy, /terms and /cookies are examples and show a 404 until those pages exist.
 - **Disclaimer** *(rich text)* — Small print under the bottom bar: regulatory disclosures, registration details. Leave empty to hide.
 - **Background** *(choice, Ink / Accent band; Style tab)* — Ink = the dark ink band. Accent band = the deep accent colour used for band sections. Both use light text and the light logo.
 
 ### Meridian menu
 
-- **Menu** *(menu)* — HubSpot navigation menu to display; manage menus in Settings > Website > Navigation.
+- **Menu** *(menu)* — HubSpot navigation menu to display. Edit menus under Settings → Content → Navigation menus.
 - **Max levels** *(number)* — Determines the number of menu tree children that can be expanded in the menu
 - **Navigation label** *(text)* — Accessible name of the menu for screen readers, e.g. Main menu.
 - **Submenu button label** *(text)* — Screen-reader text for the submenu toggle; the menu item name is added after it.
@@ -163,7 +163,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Button text** *(text)* — Hero CTA label. Leave empty to hide the button.
 - **Button link** *(link)* — Where the hero button goes, e.g. a contact page or the #contact section.
 - **Show button icon** *(on/off)* — Arrow (→) after the button label. Off by default: the primary button reads cleaner without it.
-- **Secondary text** *(text)* — Optional underlined text link next to the button. Leave empty to hide.
+- **Secondary text** *(text)* — Optional second button with an outline, next to the main one. Leave empty to hide.
 - **Secondary link** *(link)* — Where the secondary text link goes. The link is hidden when its text or URL is empty.
 - **Image** *(image)* — Optional. Shown across the full width below the text, cropped to a wide 21:9 frame — not as a background. A wide landscape photo works best; clear it to show the hero as text only.
 - **Image caption** *(text)* — Optional small caption under the image.
@@ -192,7 +192,7 @@ Part of the global header or footer; edit it there, not on a page.
   - **Caption** *(text)* — Short label explaining the figure, e.g. years in industry.
 - **Figure style** *(choice, Two-tone / Classic)* — Two-tone: figure and caption at the same size, the caption in grey, each under a hairline. Classic: a large figure with a small caption, columns divided by hairlines.
 - **Avatars** *(group, repeatable)* — Team photos shown as a row of round avatars (up to 16); leave empty to hide them.
-  - **Photo** *(image)* — Portrait photo; square images crop best, and add alt text with the person's name.
+  - **Photo** *(image)* — Portrait photo; square images crop best. Add alt text with the person's name.
 - **More label** *(text)* — Screen-reader text for the arrow link next to the avatars, e.g. Meet the team.
 - **More link** *(link)* — Page the arrow link opens; leave empty to hide the link.
 - Also: **Padding top** and **Padding bottom**, as described under [Shared fields](#shared-fields).
@@ -315,7 +315,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Heading** *(text)* — Optional section title. Leave empty to show only the people grid.
 - **Intro** *(text)* — Optional supporting line under the heading.
 - **People** *(group, repeatable)* — Team members. Photo optional; name and role should always be set for accessibility.
-  - **Photo** *(image)* — Portrait, cropped to 4:5 and shown slightly desaturated. Optional: without a photo the name and role still read as a list.
+  - **Photo** *(image)* — Portrait, cropped to 4:5 and shown in black and white (Theme settings → Layout → Photo treatment). Optional: without a photo the name and role still read as a list.
   - **Name** *(text)* — The person's name as it should appear.
   - **Role** *(text)* — Job title or specialty.
   - **Bio** *(text)* — Optional one-line blurb under the role.
@@ -331,7 +331,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Intro** *(text)* — Short intro text under the heading; leave empty to hide.
 - **Technologies** *(group, repeatable)* — Tools or platforms. Logos are shown monochrome; without a logo the name is shown.
   - **Title** *(text)* — Name of the tool.
-  - **Logo** *(image)* — Shown under the title on mobile when the item is active.
+  - **Logo** *(image)* — Logo shown in black and white instead of the name. Leave empty to show the name.
 - Also: **Padding top** and **Padding bottom**, as described under [Shared fields](#shared-fields).
 
 ### Testimonials
@@ -352,7 +352,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Pager format** *(text)* — Carousel only. Page counter between the arrows. {current} and {total} are replaced with numbers; translate the text around them.
 - Also: **Background** (Paper / Tone / Band), **Padding top** and **Padding bottom**, as described under [Shared fields](#shared-fields).
 
-### Accordion / FAQ
+### Accordion
 
 - **Label** *(text)* — Small uppercase label. Leave empty to hide.
 - **Heading** *(text)* — Section title above the accordion. Leave empty to show only the items.
@@ -376,12 +376,12 @@ Part of the global header or footer; edit it there, not on a page.
 - **Surface** *(choice, Paper / Sunk / Accent wash; Style tab)* — Paper = page background. Sunk = subtle filled band. Accent wash = light tint for callouts.
 - Also: **Padding top** and **Padding bottom**, as described under [Shared fields](#shared-fields).
 
-### CTA banner
+### Call to action
 
 - **Label** *(text)* — Small uppercase label above the heading. Leave empty to hide.
 - **Heading** *(text)* — One short line. Shown large; about 20 characters per line.
 - **Copy** *(text)* — Optional sentence under the heading.
-- **Primary button text** *(text)* — Main CTA label. Shown uppercase in the theme button style.
+- **Primary button text** *(text)* — Main call to action. Shown in the theme button style.
 - **Primary button link** *(link)* — Destination for the primary button.
 - **Secondary button text** *(text)* — Optional underlined text link next to the button. Leave empty to hide.
 - **Secondary button link** *(link)* — Destination for the secondary button.
@@ -414,7 +414,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Plans** *(group, repeatable)* — One column per plan. Mark one plan as Featured.
   - **Plan name** *(text)* — Short plan name, shown as a small label at the top of the column.
   - **Description** *(text)* — One short line under the plan name.
-  - **Price** *(text)* — Price as shown, e.g. $1,200 or On request.
+  - **Price** *(text)* — Price as shown, e.g. £1,200 or On request.
   - **Price note** *(text)* — Period or condition, e.g. per month.
   - **Features** *(text, repeatable)* — One item per line. Short lines read best.
   - **Button text** *(text)* — Button label for this plan.
@@ -430,7 +430,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Product tier** *(rich text)* — Plan name, shown as a small label. A single short line.
 - **Product description** *(rich text)* — Short description of who the plan is for.
 - **Features** *(text, repeatable)* — One item per line, separated by hairlines.
-- **Price** *(text)* — Price as displayed, including currency, e.g. $29.
+- **Price** *(text)* — Price as displayed, including currency, e.g. £29.
 - **Price timeframe** *(text)* — Billing period shown after the price, e.g. / mo; leave empty to hide.
 - **Featured** *(on/off, Style tab)* — Marks the recommended plan: an accent-coloured label above the card and a 2px accent line on top. Use on one card.
 - **Featured label** *(text)* — Text of the accent label above a featured card.
@@ -474,6 +474,8 @@ Global module in the blog post template. In the post editor click it under **Sta
 - **Label** *(text)* — Small uppercase label above the related posts under each blog post.
 - **Heading** *(text)* — Heading of the related posts block: up to three newer posts that share the post's first tag.
 - **Reading time text** *(text)* — Follows the minutes in the post's byline, e.g. 4 min read. Leave empty to hide the reading time.
+- **Show images** *(on/off, Style tab)* — An image beside each related post; a post without a featured image gets a typographic cover.
+- **Show authors** *(on/off, Style tab)* — The author's name under each related post.
 
 ### Blog labels
 
@@ -483,3 +485,5 @@ Global module in the blog templates. In the blog listing or post editor click it
 - **Author label** *(text)* — Label above the author's name on an author page. Leave empty for "Author".
 - **Topic label** *(text)* — Label above the tag name on a tag page. Leave empty for "Topic".
 - **Author box label** *(text)* — Read aloud by screen readers for the author box under each post; not shown on the page. Leave empty for "About the author".
+- **Show author photo** *(on/off, Style tab)* — The round photo in the author box under each post. Off: the box shows the name and bio only.
+

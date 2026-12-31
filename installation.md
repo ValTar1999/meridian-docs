@@ -2,16 +2,19 @@
 
 ## 1. Install the theme
 
-1. Open Meridian on the HubSpot Template Marketplace and click **Install**.
-2. Choose the HubSpot account to install into. The theme appears in your account's
-   Design Manager as `meridian`. Do not edit its files there: a theme update would overwrite
-   your changes. Everything is set from theme settings and the page editor.
+1. Open Meridian on the HubSpot Template Marketplace, click **Purchase** and complete the payment.
+2. The theme appears in your account under **Marketplace icon → Marketplace Downloads** and is
+   ready to use for pages. Updates are offered in the same place (**Install update**).
+3. Do not edit the theme's own files: an update would overwrite your changes. Everything is set
+   from theme settings and the page editor; your own code goes into a
+   [child theme](faq.md#how-do-i-add-my-own-code).
 
 Meridian needs no third-party accounts, scripts or paid apps.
 
 ## 2. Set your brand (5 minutes)
 
-Open **Settings → Website → Themes**, pick Meridian and click **Edit theme settings**.
+Open **Settings → Content → Themes & Modules**, pick Meridian and open its theme settings. From
+any page that uses Meridian you can also open **Edit → Theme** in the page editor.
 
 1. **Branding → Color preset.** Pick one of the five presets, or **Custom** to enter your own
    accent, ink (text) and paper (background) colours. See
@@ -23,11 +26,11 @@ Open **Settings → Website → Themes**, pick Meridian and click **Edit theme s
    featured image).
 4. **Typography.** The defaults are Newsreader for headings and reading text and a plain sans
    for navigation, buttons and forms. Change them if your brand has its own fonts.
-5. Click **Publish to all pages** (or **Save**) when the preview looks right.
+5. Click **Publish theme** when the preview looks right. The settings apply to every page.
 
 ## 3. Set up navigation
 
-Create your menu in **Settings → Website → Navigation**. The header module shows the menu you
+Create your menu in **Settings → Content → Navigation menus**. The header module shows the menu you
 choose in its **Menu** field; submenus open as dropdowns on desktop and in an accessible
 drawer on phones. **Max levels** controls how deep the menu goes (2 is typical).
 
@@ -43,12 +46,13 @@ content. Changes apply to every page.
   line, legal links and small-print disclaimer. The layout (three options) is in theme
   settings under **Footer**.
 
-Point the footer's legal links (Privacy, Terms, Cookies) at your own pages before you
-publish.
+The footer's legal links point to `/privacy`, `/terms` and `/cookies`, and the header and footer
+buttons to `/contact`. These pages are not created for you: create them, or change the links,
+before you publish. Until then visitors get a 404.
 
 ## 5. Create pages
 
-1. Go to **Content → Website pages → Create**.
+1. Go to **Content → Website Pages** and create a page.
 2. Choose Meridian and one of its templates. Each template starts with a sensible set of
    sections (see [Templates](templates.md)).
 3. Replace the placeholder text and images. Add, reorder or remove sections as you need:
@@ -69,7 +73,7 @@ Until a form is chosen, the Contact band shows a note in the editor reminding yo
 
 ## 7. Set up the blog
 
-Create a blog in **Settings → Website → Blog** (or use an existing one) and set its templates
+Create a blog in **Settings → Content → Blog** (or use an existing one) and set its templates
 to Meridian **Blog listing** and **Blog post**. The blog's public title is used as the
 listing heading. The **Publications** section can show the newest posts on any page.
 
@@ -77,7 +81,7 @@ listing heading. The **Publications** section can show the newest posts on any p
 
 - [ ] Colour preset, logos and favicon set
 - [ ] Menu chosen in the header
-- [ ] Footer email, offices, social links and legal links updated
+- [ ] Footer email, offices, social links and legal links updated, and the linked pages exist
 - [ ] Forms chosen in every Contact band and in the footer
 - [ ] Demo text, numbers, quotes and photos replaced
 - [ ] Every image has alt text

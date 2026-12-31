@@ -6,7 +6,7 @@
 
 Use the section's **Background** field: **Paper**, **Tone** (a quiet tinted panel) or **Band**
 (a deep accent band with light text). Rich text+ offers Paper, Sunk and Accent wash, and the
-CTA banner offers Ink or Paper, and the Contact band's **Surface** offers Paper or Paper, sunk. Apart from
+Call to action offers Ink or Paper, and the Contact band's **Surface** offers Paper or Paper, sunk. Apart from
 the **Meridian menu** module, modules deliberately have no free colour pickers. Every colour
 comes from the theme's colour preset, so text stays readable and the site stays consistent.
 To change the colours everywhere, change the preset or use **Custom** in
@@ -23,8 +23,8 @@ blog images always keep their colours.
 
 The footer is always a dark band. Upload a light or white version of your logo to
 **Theme settings → Branding → Logo (light)** or to the footer's own **Logo** field.
-Alternatively, type your firm's name into the footer's **Wordmark text** and it is set in
-the heading font instead of an image.
+The logo shows when the footer's **Wordmark text** is empty; with a wordmark the firm's name is
+set in the heading font instead of an image.
 
 ### Can I use my own fonts?
 
@@ -102,7 +102,7 @@ them.
 HubSpot's blog comments load an extra script. If you don't use comments, turn them off in the
 blog settings; the post template works without them.
 
-### There is a "Created on HubSpot" badge on my site
+### There is a HubSpot badge on my site
 
 HubSpot adds it on free plans. It is not part of the theme and goes away on paid plans.
 
@@ -120,7 +120,8 @@ HubSpot from scoring your pages in its Lighthouse check. Use plain hex or `rgba(
 
 ### Is the theme accessible?
 
-Meridian is built to WCAG 2.1 AA: text contrast of at least 4.5:1 in every preset, a skip
-link, visible keyboard focus, an accessible mobile menu, accordion, tabs and carousel, and
+Meridian is designed with WCAG 2.1 AA in mind: text contrast of at least 4.5:1 in every preset, a skip
+link, visible keyboard focus, keyboard access to the mobile menu, accordion, tabs and carousel, and
 reduced motion for visitors who ask for it. Keep it that way by adding alt text to every image,
-using one H1 per page, and checking contrast if you use custom colours.
+using one H1 per page, and checking contrast if you use custom colours. It has not been audited by a
+third party.

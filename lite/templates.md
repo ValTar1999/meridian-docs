@@ -7,9 +7,9 @@ that order. They are a starting point: reorder, remove or add sections freely in
 
 | Template | Starts with | Use it for |
 |---|---|---|
-| **Home** | Hero · Services index · Testimonials · CTA banner · Contact band | The home page. |
+| **Home** | Hero · Services index · Testimonials · Call to action · Contact band | The home page. |
 | **About** | Image + text (page title) · Testimonials · Contact band | Who you are and how you work. |
-| **Services** | Image + text (page title) · Services index · Stats · Logo bar · Accordion / FAQ · Pricing table · CTA banner · Contact band | A services overview or a single service page. |
+| **Services** | Image + text (page title) · Services index · Stats · Logo bar · Accordion · Pricing table · Call to action · Contact band | A services overview or a single service page. |
 | **Contact** | Contact band (two columns, with the page H1) | A contact page with your email and a HubSpot form. |
 | **Blog listing** | Blog heading · post list · subscribe form | The blog's main page, tag pages and author pages. |
 | **Blog post** | Article | Each blog post. |
@@ -37,8 +37,9 @@ comments, turn them off in the blog settings.
 
 ## System templates
 
-Set these under **Settings → Website → Pages → System pages** (or the equivalent in your
-account). They share the site's header, footer and typography.
+Set the 404, 500, search results and password prompt templates under **Settings → Content →
+Pages → System Pages**, and the email subscription templates under **Settings → Marketing →
+Email → Subscriptions**. They share the site's header, footer and typography.
 
 | Template | Shown when |
 |---|---|

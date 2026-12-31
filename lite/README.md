@@ -6,7 +6,7 @@ paper background, generous margins and one accent colour.
 
 [Meridian Lite and Meridian Pro](free-vs-pro.md) lists what the paid Meridian Pro adds.
 
-Live demo: https://150024444.hs-sites-eu1.com/
+Live demo: https://lite.meridianthemes.com/
 
 ## Contents
 

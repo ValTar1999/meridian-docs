@@ -1,15 +1,17 @@
 # Privacy Policy
 
-Last updated: 19 December 2026
+Last updated: 31 December 2026
 
 This policy explains what personal data Vladislav Țărnă, trading as Meridian Themes
-("we", "us"), handles in connection with the Meridian HubSpot CMS themes, Meridian Pro and the
-free Meridian Lite (each "the Theme"), and this documentation site. Contact: www.vladtarna25@gmail.com.
+("we", "us"), Chișinău, Republic of Moldova, handles in connection with Meridian, a theme for
+HubSpot (Meridian Pro and the free Meridian Lite, each "the Theme"), its demo sites and this
+documentation site. We are the controller of that data. Contact: www.vladtarna25@gmail.com.
 
 ## The Theme collects nothing for us
 
 The Theme runs inside your HubSpot account. It sets no cookies, stores nothing in the
-visitor's browser and sends no data to us or to any third party. Forms, analytics, cookie
+visitor's browser and sends no data to us or to any third party other than HubSpot, which
+serves your site (and, in the Pricing card module of Meridian Pro, HubSpot's own payment form). Forms, analytics, cookie
 banners and visitor tracking on sites built with the Theme are HubSpot features, set up and
 controlled by you under HubSpot's own terms. For your site visitors, you (and HubSpot) are
 responsible for their data, not us.
@@ -20,17 +22,27 @@ responsible for their data, not us.
 |---|---|---|---|
 | Your name, email address and HubSpot account ID | HubSpot, when you install or buy the Theme | To provide the licence, updates and support | As long as you use the Theme, then up to 2 years |
 | Order and payment details (amount, date, order ID; never full card numbers); none for the free Meridian Lite | Our payment provider (PayPal) | To process payments and refunds, and for tax and accounting records | As long as Moldovan tax and accounting law requires |
+| Anything you type into a form on a demo site (`pro.` and `lite.meridianthemes.com`) | You | To answer you. The firm shown on the demo sites is invented; messages reach us, not that firm. Please don't send real client data | Up to 2 years after the conversation ends |
+| Visits to the demo sites (page views, approximate location, a visitor ID in a cookie) | HubSpot analytics on the demo sites | To see which demo pages are used | As long as HubSpot keeps it |
 | Anything you send us by email (name, email address, account ID, screenshots, page links) | You | To answer your question or fix the problem | Up to 2 years after the conversation ends |
 
 We do not sell your data, use it for advertising, or send marketing emails unless you ask
 for them.
 
-**Legal basis** (where the GDPR or a similar law applies): performance of our contract with
-you for licence, updates and support; legal obligation for tax and accounting records.
+**Legal basis** (Moldovan Law No. 195/2024, the GDPR or a similar law, where they apply):
+
+- performance of our contract with you, for the licence, updates, support and payments;
+- our legitimate interest in running and supporting the Theme, when you write to us or use it on
+  behalf of a company;
+- legal obligation, for tax and accounting records;
+- your consent, for analytics cookies on the demo sites where the law requires it.
+
+You don't have to give us any data. Without the order details we cannot provide the licence or a
+refund, and without an email address we cannot answer you.
 
 ## Who else processes it
 
-- **HubSpot** runs the Template Marketplace and your account: [HubSpot Privacy Policy](https://legal.hubspot.com/privacy-policy).
+- **HubSpot** runs the Template Marketplace, your account and our demo sites: [HubSpot Privacy Policy](https://legal.hubspot.com/privacy-policy).
 - **PayPal** processes payments for Meridian Pro (Meridian Lite is free): [PayPal Privacy Statement](https://www.paypal.com/webapps/mpp/ua/privacy-full).
 - **Google** (Gmail) hosts our support email.
 - **GitHub** hosts this documentation site and may log visitors' IP addresses for security:
@@ -42,9 +54,14 @@ protect transfers with the safeguards described in their own policies.
 
 ## Your rights
 
-You can ask us for a copy of your data, to correct it, or to delete it (unless we must keep
-it for tax records). Write to www.vladtarna25@gmail.com. If you are in the EU, UK or a
-similar jurisdiction, you can also complain to your data protection authority.
+You can ask us for a copy of your data, to correct it, to delete it (unless we must keep it for
+tax records), to limit how we use it, or to hand it over in a common file format. You can object to
+use based on our legitimate interest, and withdraw consent at any time. Write to
+www.vladtarna25@gmail.com; we answer within one month.
+
+You can also complain to the National Center for Personal Data Protection of the Republic of
+Moldova (Centrul Național pentru Protecția Datelor cu Caracter Personal, datepersonale.md) or, in
+the EU and UK, to your local data protection authority.
 
 ## Changes
 

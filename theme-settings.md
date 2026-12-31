@@ -1,6 +1,6 @@
 # Theme settings
 
-Open **Settings → Website → Themes → Meridian Pro → Edit theme settings**. Every setting below
+Open **Settings → Content → Themes & Modules**, pick Meridian Pro and open its theme settings. Every setting below
 applies to the whole site. Leave a setting empty to keep the theme default.
 
 ## Branding
@@ -12,8 +12,8 @@ applies to the whole site. Leave a setting empty to keep the theme default.
 | **Accent color**, **Ink color**, **Paper color** | Used only with the **Custom** preset. |
 | **Logo (dark)** | Your mark for light backgrounds. Falls back to the primary logo in your account's brand kit. |
 | **Logo (light)** | A light or white mark for the dark footer. Falls back to the dark logo. |
-| **Favicon** | Browser tab icon, a square PNG or SVG of at least 32×32. Meridian ships an M on ink; replace it with your own mark. If you clear the field, the account favicon from your brand kit is used. |
-| **Default share image** | Used by social networks when a page has no featured image. 1200×630 recommended. Meridian ships a photo of a quiet office here; replace it with your own. |
+| **Favicon** | Browser tab icon, a square PNG or SVG of at least 32×32. Empty by default: the favicon from your brand kit is used, and without one the theme's own mark. |
+| **Default share image** | Used by social networks when a page has no featured image. 1200×630 recommended. Empty by default: the theme then uses its photo of a quiet office, so upload your own before launch. |
 
 ### Colour presets
 
@@ -60,7 +60,7 @@ these three automatically, so the whole site follows your brand.
 |---|---|---|
 | **Container width** | 1200 | Maximum width of the content column, in pixels. |
 | **Section spacing** | 128 | Vertical space around sections. At 128, each Meridian section gets 100px above and below on wide screens and 50px on phones and tablets; the value scales the same way when you move it. The hero and blog pages use up to the full value (at least 64px). |
-| **Radius scale** | None (0px) | Corner radius of forms and fields, dropdown menus, icon buttons, Rich text+ boxes and quote cards: None, Subtle (4px), Medium (10px), Rounded (16px). Buttons are always pills by design; avatars stay round. |
+| **Radius scale** | None (0px) | Corner radius of forms and fields, dropdown menus and icon buttons: None, Subtle (4px), Medium (10px), Rounded (16px). Buttons are always pills by design; avatars stay round. |
 | **Photo treatment** | Mono | How photos look in Team grid, Testimonials, About intro, Story and Image + text. **Mono**: black and white. **Duotone**: tinted with the accent. **None**: original colour. Logos, the hero image and blog images always keep their colours. |
 
 ## Header
@@ -69,7 +69,7 @@ these three automatically, so the whole site follows your brand.
 |---|---|---|
 | **Layout** | Logo left, nav + CTA | Five structures: *Logo left, nav right* · *Logo left, nav + CTA* · *Logo center, nav below* · *Split nav, logo center* · *Wordmark center, nav cells below* (menu items as equal cells between hairlines). |
 | **Sticky header** | On | Keeps the header visible while scrolling. |
-| **Logo** | empty | A header-only logo, if it differs from the branding logo. |
+| **Logo** | empty | A header-only logo, if it differs from **Branding → Logo (dark)**. |
 
 The menu, call to action and search icon are set in the header module itself (see
 [Sections and modules → Header](sections-and-modules.md#meridian-header)).
@@ -81,11 +81,11 @@ The footer is a dark (ink) band with light text. It follows the colour preset.
 | Setting | Default | What it does |
 |---|---|---|
 | **Layout** | Mega, three columns | **Mega, three columns**: three columns (brand, offices, newsletter). **Brand left, links right**: brand and newsletter, offices hidden. **Centered minimal**: one centred column, offices hidden. |
-| **Logo** | empty | Footer logo. Use the light mark, since the footer is dark. |
+| **Logo** | empty | A footer-only logo, if it differs from **Branding → Logo (light)**. Use a light version, since the footer is dark. |
 
 ## Buttons
 
-Applies to theme buttons, HubSpot CTAs and form submit buttons. Colours always follow the
+Applies to theme buttons, HubSpot CTAs and form submit buttons, including **Style** and **Hover**. Colours always follow the
 preset (ink fill, paper text) so the text on a button can never become unreadable.
 
 | Setting | Default | What it does |

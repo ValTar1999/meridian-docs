@@ -26,9 +26,9 @@ Pro template of the same name in the page settings.
 
 | Section | Lite | Pro |
 |---|:-:|:-:|
-| Accordion / FAQ | ✓ | ✓ |
+| Accordion | ✓ | ✓ |
+| Call to action | ✓ | ✓ |
 | Contact band | ✓ | ✓ |
-| CTA banner | ✓ | ✓ |
 | Hero | ✓ | ✓ |
 | Image + text | ✓ | ✓ |
 | Logo bar | ✓ | ✓ |
@@ -53,11 +53,11 @@ Pro template of the same name in the page settings.
 
 | Module | Lite | Pro |
 |---|:-:|:-:|
-| Accordion / FAQ | ✓ | ✓ |
+| Accordion | ✓ | ✓ |
 | Blog labels | ✓ | ✓ |
+| Call to action | ✓ | ✓ |
 | Cards grid | ✓ | ✓ |
 | Contact band | ✓ | ✓ |
-| CTA banner | ✓ | ✓ |
 | Footer | ✓ | ✓ |
 | Hero | ✓ | ✓ |
 | Image + text | ✓ | ✓ |
