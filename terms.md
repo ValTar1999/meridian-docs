@@ -18,6 +18,11 @@ product and is not made, sponsored or endorsed by HubSpot.
 
 Email is the quickest way to get support.
 
+**Free modules.** These terms also cover our two free modules for HubSpot, Aligned Pricing Table and
+Question and Answer Accordion. For them "the Theme" means the module you installed. They are free, so
+sections 2 and 4 do not apply, and support works as it does for Quarterbound Lite. A module has no
+`license.txt` of its own: the [summary below](#licence) is its licence.
+
 By installing the Theme you agree to these terms, to the
 [licence agreement](#licence) included with the Theme, and to HubSpot's own Template
 Marketplace terms, which also apply to every purchase and installation.
