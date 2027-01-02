@@ -4,7 +4,8 @@ Last updated: 2 January 2027
 
 This policy explains what personal data Vladislav Țărnă ("we", "us"), Chișinău, Republic of Moldova,
 handles in connection with Quarterbound, a theme for HubSpot (Quarterbound Pro and the free Quarterbound Lite, each "the Theme"), its demo sites and this
-documentation site. We are the controller of that data. Contact: www.vladtarna25@gmail.com.
+documentation site. We are the controller of that data. Contact: www.vladtarna25@gmail.com; our
+address and phone number are in the [Terms of Service](terms.md).
 
 ## The Theme collects nothing for us
 

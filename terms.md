@@ -4,9 +4,19 @@ Last updated: 2 January 2027
 
 These terms apply when you install or buy Quarterbound, a theme for HubSpot, in its Quarterbound Pro
 edition or the free Quarterbound Lite edition (each "the Theme"), from the HubSpot Template
-Marketplace. The Theme is provided by Vladislav Țărnă ("we", "us"),
-Chișinău, Republic of Moldova. Contact: www.vladtarna25@gmail.com. Quarterbound is an independent
+Marketplace. The Theme is provided by Vladislav Țărnă ("we", "us"). Quarterbound is an independent
 product and is not made, sponsored or endorsed by HubSpot.
+
+**Seller**
+
+| | |
+|---|---|
+| Name | Vladislav Țărnă |
+| Address | bd. Grigore Vieru 25, MD-2005 Chișinău, Republic of Moldova |
+| Phone | +373 79 779 557 |
+| Email | www.vladtarna25@gmail.com |
+
+Email is the quickest way to get support.
 
 By installing the Theme you agree to these terms, to the
 [licence agreement](#licence) included with the Theme, and to HubSpot's own Template
