@@ -2,8 +2,8 @@
 
 Last updated: 2 January 2027
 
-This policy explains what personal data Vladislav Țărnă ("we", "us"), Chișinău, Republic of Moldova, handles in connection with Quarterbound, a theme for
-HubSpot (Quarterbound Pro and the free Quarterbound Lite, each "the Theme"), its demo sites and this
+This policy explains what personal data Vladislav Țărnă ("we", "us"), Chișinău, Republic of Moldova,
+handles in connection with Quarterbound, a theme for HubSpot (Quarterbound Pro and the free Quarterbound Lite, each "the Theme"), its demo sites and this
 documentation site. We are the controller of that data. Contact: www.vladtarna25@gmail.com.
 
 ## The Theme collects nothing for us
@@ -22,6 +22,7 @@ responsible for their data, not us.
 | Your name, email address and HubSpot account ID | HubSpot, when you install or buy the Theme | To provide the licence, updates and support | As long as you use the Theme, then up to 2 years |
 | Order and payment details (amount, date, order ID; never full card numbers); none for the free Quarterbound Lite | Our payment provider (PayPal) | To process payments and refunds, and for tax and accounting records | As long as Moldovan tax and accounting law requires |
 | Anything you type into a form on a demo site (`pro.` and `lite.meridianthemes.com`) | You | To answer you. The firm shown on the demo sites is invented; messages reach us, not that firm. Please don't send real client data | Up to 2 years after the conversation ends |
+| Your name, email address and order details, if you [withdraw from a purchase](withdrawal.md) | You, through a form hosted by HubSpot | To handle the withdrawal and the refund | As long as Moldovan tax and accounting law requires |
 | Visits to the demo sites (page views, approximate location, a visitor ID in a cookie) | HubSpot analytics on the demo sites | To see which demo pages are used | As long as HubSpot keeps it |
 | Anything you send us by email (name, email address, account ID, screenshots, page links) | You | To answer your question or fix the problem | Up to 2 years after the conversation ends |
 

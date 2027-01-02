@@ -19,6 +19,7 @@ Live demo: https://pro.meridianthemes.com/
 6. [Quarterbound Lite and Quarterbound Pro](free-vs-pro.md): what the free edition includes and what
    Pro adds.
 7. [Terms of Service](terms.md) (licence, support and refunds) and [Privacy Policy](privacy.md).
+8. [Withdraw from your purchase](withdrawal.md): for consumers, within 14 days.
 
 ## What is in the theme
 

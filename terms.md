@@ -43,15 +43,26 @@ details. If tax applies to your purchase, it is shown before you pay.
 
 ## 4. Refunds
 
+**If you buy as a consumer** (for yourself, not for your business) and live in the EU, the EEA, the
+UK or another country whose law gives you this right, you can withdraw from the purchase within
+14 days of buying, without giving a reason:
+
+- Use the button on the page [Withdraw from your purchase](withdrawal.md), or write to
+  www.vladtarna25@gmail.com.
+- We confirm by email that we received it, with the date and time, and refund the full price within
+  14 days of receiving it.
+
+**For every buyer**, businesses included:
+
 - If the Theme does not work as described on its listing and we cannot fix the problem
   within 14 days of your report, we will refund the full price. We also refund if support we
   promised is not provided, or if the Theme has a security flaw that is not fixed promptly.
 - Ask for a refund within 14 days of purchase by writing to www.vladtarna25@gmail.com with
   your order details and a short description of the problem.
-- We do not refund because you changed your mind after building pages with the Theme, or
+- Apart from the consumer right above, we do not refund because you changed your mind, or
   for problems caused by your own code changes, other software or your HubSpot plan.
 - These rules come on top of your rights under the law. If you buy as a consumer, your statutory
-  rights, including any right to withdraw and rights for faulty digital content, are not affected.
+  rights, including rights for faulty digital content, are not affected.
 - Refunds go back to the original payment method through our payment provider. After a
   refund the licence ends and you must remove the Theme from your account.
 
