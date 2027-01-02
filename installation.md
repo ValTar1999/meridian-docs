@@ -2,26 +2,26 @@
 
 ## 1. Install the theme
 
-1. Open Meridian on the HubSpot Template Marketplace, click **Purchase** and complete the payment.
+1. Open Quarterbound on the HubSpot Template Marketplace, click **Purchase** and complete the payment.
 2. The theme appears in your account under **Marketplace icon → Marketplace Downloads** and is
    ready to use for pages. Updates are offered in the same place (**Install update**).
 3. Do not edit the theme's own files: an update would overwrite your changes. Everything is set
    from theme settings and the page editor; your own code goes into a
    [child theme](faq.md#how-do-i-add-my-own-code).
 
-Meridian needs no third-party accounts, scripts or paid apps.
+Quarterbound needs no third-party accounts, scripts or paid apps.
 
 ## 2. Set your brand (5 minutes)
 
-Open **Settings → Content → Themes & Modules**, pick Meridian and open its theme settings. From
-any page that uses Meridian you can also open **Edit → Theme** in the page editor.
+Open **Settings → Content → Themes & Modules**, pick Quarterbound and open its theme settings. From
+any page that uses Quarterbound you can also open **Edit → Theme** in the page editor.
 
 1. **Branding → Color preset.** Pick one of the five presets, or **Custom** to enter your own
    accent, ink (text) and paper (background) colours. See
    [Theme settings → Branding](theme-settings.md#branding).
 2. **Branding → Logo (dark)** for light backgrounds, and **Logo (light)** for the dark footer.
    If you set a primary logo in your account's brand kit,
-   Meridian uses it automatically.
+   Quarterbound uses it automatically.
 3. **Branding → Favicon** and **Default share image** (1200×630, used when a page has no
    featured image).
 4. **Typography.** The defaults are Newsreader for headings and reading text and a plain sans
@@ -53,17 +53,17 @@ before you publish. Until then visitors get a 404.
 ## 5. Create pages
 
 1. Go to **Content → Website Pages** and create a page.
-2. Choose Meridian and one of its templates. Each template starts with a sensible set of
+2. Choose Quarterbound and one of its templates. Each template starts with a sensible set of
    sections (see [Templates](templates.md)).
 3. Replace the placeholder text and images. Add, reorder or remove sections as you need:
-   the **Sections** tab in the editor lists all Meridian sections.
+   the **Sections** tab in the editor lists all Quarterbound sections.
 
 The demo content describes a fictional London accounting firm. Replace all of it, including
 names, figures, quotes and photos, before going live.
 
 ## 6. Connect your forms
 
-Meridian styles HubSpot forms; it does not ship its own. Create your forms in
+Quarterbound styles HubSpot forms; it does not ship its own. Create your forms in
 **Marketing → Forms**, then choose them in:
 
 - the **Contact band** module (Home, About, Services, Contact and Landing page templates), and
@@ -74,7 +74,7 @@ Until a form is chosen, the Contact band shows a note in the editor reminding yo
 ## 7. Set up the blog
 
 Create a blog in **Settings → Content → Blog** (or use an existing one) and set its templates
-to Meridian **Blog listing** and **Blog post**. The blog's public title is used as the
+to Quarterbound **Blog listing** and **Blog post**. The blog's public title is used as the
 listing heading. The **Publications** section can show the newest posts on any page.
 
 ## Before you go live

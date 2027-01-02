@@ -61,7 +61,7 @@ Fields described as *repeatable* are lists: add, remove and drag items to reorde
 
 Fields are listed as they appear in the editor.
 
-### Meridian header
+### Quarterbound header
 
 Part of the global header or footer; edit it there, not on a page.
 
@@ -115,7 +115,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Disclaimer** *(rich text)* — Small print under the bottom bar: regulatory disclosures, registration details. Leave empty to hide.
 - **Background** *(choice, Ink / Accent band; Style tab)* — Ink = the dark ink band. Accent band = the deep accent colour used for band sections. Both use light text and the light logo.
 
-### Meridian menu
+### Quarterbound menu
 
 - **Menu** *(menu)* — HubSpot navigation menu to display. Edit menus under Settings → Content → Navigation menus.
 - **Max levels** *(number)* — Determines the number of menu tree children that can be expanded in the menu
@@ -144,7 +144,7 @@ Part of the global header or footer; edit it there, not on a page.
   - **Alignment** *(group)* — Horizontal position of the icon row.
     - **Alignment** *(alignment)* — Aligns the icons left, center or right within the column.
 
-### Meridian button
+### Quarterbound button
 
 - **Button text** *(text)* — Text shown on the button; keep it short (1-3 words).
 - **Button link** *(link)* — Where the button goes: a page, URL, file, email address or CTA. With no link the button shows only in the editor, not on the live page.
@@ -454,7 +454,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **All posts link text** *(text)* — Link to the blog's main page, under the list. Leave empty to hide.
 - Also: **Background** (Paper / Tone / Band), **Padding top** and **Padding bottom**, as described under [Shared fields](#shared-fields).
 
-### Meridian post list
+### Quarterbound post list
 
 - **Show thumbnails** *(on/off, Style tab)* — Show the featured image as a small 3:2 thumbnail on the right. Rows without an image keep the same layout.
 - **Show authors** *(on/off)* — Show the author name under the summary.

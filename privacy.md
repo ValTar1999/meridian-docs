@@ -1,17 +1,16 @@
 # Privacy Policy
 
-Last updated: 31 December 2026
+Last updated: 2 January 2027
 
-This policy explains what personal data Vladislav Țărnă, trading as Meridian Themes
-("we", "us"), Chișinău, Republic of Moldova, handles in connection with Meridian, a theme for
-HubSpot (Meridian Pro and the free Meridian Lite, each "the Theme"), its demo sites and this
+This policy explains what personal data Vladislav Țărnă ("we", "us"), Chișinău, Republic of Moldova, handles in connection with Quarterbound, a theme for
+HubSpot (Quarterbound Pro and the free Quarterbound Lite, each "the Theme"), its demo sites and this
 documentation site. We are the controller of that data. Contact: www.vladtarna25@gmail.com.
 
 ## The Theme collects nothing for us
 
 The Theme runs inside your HubSpot account. It sets no cookies, stores nothing in the
 visitor's browser and sends no data to us or to any third party other than HubSpot, which
-serves your site (and, in the Pricing card module of Meridian Pro, HubSpot's own payment form). Forms, analytics, cookie
+serves your site (and, in the Pricing card module of Quarterbound Pro, HubSpot's own payment form). Forms, analytics, cookie
 banners and visitor tracking on sites built with the Theme are HubSpot features, set up and
 controlled by you under HubSpot's own terms. For your site visitors, you (and HubSpot) are
 responsible for their data, not us.
@@ -21,7 +20,7 @@ responsible for their data, not us.
 | Data | Where it comes from | Why we use it | How long we keep it |
 |---|---|---|---|
 | Your name, email address and HubSpot account ID | HubSpot, when you install or buy the Theme | To provide the licence, updates and support | As long as you use the Theme, then up to 2 years |
-| Order and payment details (amount, date, order ID; never full card numbers); none for the free Meridian Lite | Our payment provider (PayPal) | To process payments and refunds, and for tax and accounting records | As long as Moldovan tax and accounting law requires |
+| Order and payment details (amount, date, order ID; never full card numbers); none for the free Quarterbound Lite | Our payment provider (PayPal) | To process payments and refunds, and for tax and accounting records | As long as Moldovan tax and accounting law requires |
 | Anything you type into a form on a demo site (`pro.` and `lite.meridianthemes.com`) | You | To answer you. The firm shown on the demo sites is invented; messages reach us, not that firm. Please don't send real client data | Up to 2 years after the conversation ends |
 | Visits to the demo sites (page views, approximate location, a visitor ID in a cookie) | HubSpot analytics on the demo sites | To see which demo pages are used | As long as HubSpot keeps it |
 | Anything you send us by email (name, email address, account ID, screenshots, page links) | You | To answer your question or fix the problem | Up to 2 years after the conversation ends |
@@ -43,7 +42,7 @@ refund, and without an email address we cannot answer you.
 ## Who else processes it
 
 - **HubSpot** runs the Template Marketplace, your account and our demo sites: [HubSpot Privacy Policy](https://legal.hubspot.com/privacy-policy).
-- **PayPal** processes payments for Meridian Pro (Meridian Lite is free): [PayPal Privacy Statement](https://www.paypal.com/webapps/mpp/ua/privacy-full).
+- **PayPal** processes payments for Quarterbound Pro (Quarterbound Lite is free): [PayPal Privacy Statement](https://www.paypal.com/webapps/mpp/ua/privacy-full).
 - **Google** (Gmail) hosts our support email.
 - **GitHub** hosts this documentation site and may log visitors' IP addresses for security:
   [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).

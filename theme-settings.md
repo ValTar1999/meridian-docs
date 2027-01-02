@@ -1,6 +1,6 @@
 # Theme settings
 
-Open **Settings → Content → Themes & Modules**, pick Meridian Pro and open its theme settings. Every setting below
+Open **Settings → Content → Themes & Modules**, pick Quarterbound Pro and open its theme settings. Every setting below
 applies to the whole site. Leave a setting empty to keep the theme default.
 
 ## Branding
@@ -59,7 +59,7 @@ these three automatically, so the whole site follows your brand.
 | Setting | Default | What it does |
 |---|---|---|
 | **Container width** | 1200 | Maximum width of the content column, in pixels. |
-| **Section spacing** | 128 | Vertical space around sections. At 128, each Meridian section gets 100px above and below on wide screens and 50px on phones and tablets; the value scales the same way when you move it. The hero and blog pages use up to the full value (at least 64px). |
+| **Section spacing** | 128 | Vertical space around sections. At 128, each Quarterbound section gets 100px above and below on wide screens and 50px on phones and tablets; the value scales the same way when you move it. The hero and blog pages use up to the full value (at least 64px). |
 | **Radius scale** | None (0px) | Corner radius of forms and fields, dropdown menus and icon buttons: None, Subtle (4px), Medium (10px), Rounded (16px). Buttons are always pills by design; avatars stay round. |
 | **Photo treatment** | Mono | How photos look in Team grid, Testimonials, About intro, Story and Image + text. **Mono**: black and white. **Duotone**: tinted with the accent. **None**: original colour. Logos, the hero image and blog images always keep their colours. |
 
@@ -72,7 +72,7 @@ these three automatically, so the whole site follows your brand.
 | **Logo** | empty | A header-only logo, if it differs from **Branding → Logo (dark)**. |
 
 The menu, call to action and search icon are set in the header module itself (see
-[Sections and modules → Header](sections-and-modules.md#meridian-header)).
+[Sections and modules → Header](sections-and-modules.md#quarterbound-header)).
 
 ## Footer
 

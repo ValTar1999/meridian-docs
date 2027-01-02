@@ -7,7 +7,7 @@
 Use the section's **Background** field: **Paper**, **Tone** (a quiet tinted panel) or **Band**
 (a deep accent band with light text). Rich text+ offers Paper, Sunk and Accent wash, and the
 Call to action offers Ink or Paper, and the Contact band's **Surface** offers Paper or Paper, sunk. Apart from
-the **Meridian menu** module, modules deliberately have no free colour pickers. Every colour
+the **Quarterbound menu** module, modules deliberately have no free colour pickers. Every colour
 comes from the theme's colour preset, so text stays readable and the site stays consistent.
 To change the colours everywhere, change the preset or use **Custom** in
 [theme settings](theme-settings.md#branding).
@@ -44,7 +44,7 @@ section opens the page, and H2 otherwise. Section headings in the other modules 
 
 Create the form in **Marketing → Forms**, then choose it in the Contact band's **Form** field
 or the footer's **Newsletter form**. In the form's own settings choose what happens after
-submission: an inline thank-you message or a redirect. Meridian styles all HubSpot forms,
+submission: an inline thank-you message or a redirect. Quarterbound styles all HubSpot forms,
 including two-column rows (side by side on desktop, stacked on phones), checkboxes, radio
 buttons and consent text.
 
@@ -82,7 +82,7 @@ Nearly all visible text lives in module fields:
 - **"Blog", "Author" and "Topic"** above the blog title, and the screen-reader label of the author
   box under posts: the global **Blog labels** module, opened the same way from the blog listing
   or a post. The screen-reader labels of the tag filter and the page links are fields of the
-  **Meridian post list** module.
+  **Quarterbound post list** module.
 - **System pages** (404, 500, password, membership): the heading and text are rich text you
   edit on each system page. The membership form labels ("Email", "Password") come from
   HubSpot's own tags, and the browser tab titles of system pages are fixed in the templates
@@ -94,7 +94,7 @@ Nearly all visible text lives in module fields:
 ### I can't choose the 404 or other system pages
 
 Some HubSpot plans don't include the system page settings. HubSpot then uses its own default
-pages. The Meridian system templates become available as soon as your plan allows choosing
+pages. The Quarterbound system templates become available as soon as your plan allows choosing
 them.
 
 ### Blog posts load slowly on phones
@@ -113,14 +113,14 @@ HubSpot adds it on free plans. It is not part of the theme and goes away on paid
 Don't edit the theme's files directly: a theme update from the Marketplace would replace your
 changes. Create a **child theme** instead (in the Design Manager, right-click the theme and
 choose **Create child theme**) and make your changes there. The child inherits everything else
-from Meridian, including future updates.
+from Quarterbound, including future updates.
 
 If you add custom CSS, note that colours mixed with the CSS `color-mix()` function stop
 HubSpot from scoring your pages in its Lighthouse check. Use plain hex or `rgba()` colours.
 
 ### Is the theme accessible?
 
-Meridian is designed with WCAG 2.1 AA in mind: text contrast of at least 4.5:1 in every preset, a skip
+Quarterbound is designed with WCAG 2.1 AA in mind: text contrast of at least 4.5:1 in every preset, a skip
 link, visible keyboard focus, keyboard access to the mobile menu, accordion, tabs and carousel, and
 reduced motion for visitors who ask for it. Keep it that way by adding alt text to every image,
 using one H1 per page, and checking contrast if you use custom colours. It has not been audited by a

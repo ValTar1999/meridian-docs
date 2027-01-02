@@ -1,11 +1,11 @@
 # Terms of Service
 
-Last updated: 31 December 2026
+Last updated: 2 January 2027
 
-These terms apply when you install or buy Meridian, a theme for HubSpot, in its Meridian Pro
-edition or the free Meridian Lite edition (each "the Theme"), from the HubSpot Template
-Marketplace. The Theme is provided by Vladislav Țărnă, trading as Meridian Themes ("we", "us"),
-Chișinău, Republic of Moldova. Contact: www.vladtarna25@gmail.com. Meridian is an independent
+These terms apply when you install or buy Quarterbound, a theme for HubSpot, in its Quarterbound Pro
+edition or the free Quarterbound Lite edition (each "the Theme"), from the HubSpot Template
+Marketplace. The Theme is provided by Vladislav Țărnă ("we", "us"),
+Chișinău, Republic of Moldova. Contact: www.vladtarna25@gmail.com. Quarterbound is an independent
 product and is not made, sponsored or endorsed by HubSpot.
 
 By installing the Theme you agree to these terms, to the
@@ -16,7 +16,7 @@ Marketplace terms, which also apply to every purchase and installation.
 
 - A licence to use the Theme in the HubSpot account it was installed into, for any number of
   your own websites and sites you build for your clients in that account. Another account needs
-  its own purchase or, for Meridian Lite, its own free installation. The full licence is in the Theme's
+  its own purchase or, for Quarterbound Lite, its own free installation. The full licence is in the Theme's
   `license.txt` and summarised [below](#licence).
 - Updates published through the HubSpot Template Marketplace for as long as the Theme is
   listed there.
@@ -24,7 +24,7 @@ Marketplace terms, which also apply to every purchase and installation.
 
 ## 2. Price and payment
 
-Meridian Lite is free: nothing is charged, so this section and section 4 (Refunds) do not apply
+Quarterbound Lite is free: nothing is charged, so this section and section 4 (Refunds) do not apply
 to it. Everything else in these terms does.
 
 The price is shown on the Theme's marketplace listing. Payment is taken by our payment
@@ -35,7 +35,7 @@ details. If tax applies to your purchase, it is shown before you pay.
 
 - Write to www.vladtarna25@gmail.com from the email address you used to install the Theme,
   and include your HubSpot account ID and a link to the page in question.
-- For Meridian Pro we aim to reply within two business days. Meridian Lite is free: we read every
+- For Quarterbound Pro we aim to reply within two business days. Quarterbound Lite is free: we read every
   message and fix defects, but cannot promise a reply time.
 - Support covers installing the Theme, using its settings, templates, sections and modules,
   and fixing defects in the Theme. It does not cover custom development, third-party

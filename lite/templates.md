@@ -20,9 +20,9 @@ that order. They are a starting point: reorder, remove or add sections freely in
   name, and on an author page it is the author's name and bio. The small label above it reads
   "Blog", "Topic" or "Author"; change the words in the global **Blog labels** module (click it
   under **Static modules**, then **Open in global content editor**).
-- The **Meridian post list** module controls the list: thumbnails, author names, a larger
+- The **Quarterbound post list** module controls the list: thumbnails, author names, a larger
   featured first post, and a tag filter above the list. See
-  [Sections and modules → Meridian post list](sections-and-modules.md#meridian-post-list).
+  [Sections and modules → Quarterbound post list](sections-and-modules.md#quarterbound-post-list).
 - A HubSpot subscribe form follows the list.
 
 ### Blog post

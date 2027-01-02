@@ -51,7 +51,7 @@ Fields described as *repeatable* are lists: add, remove and drag items to reorde
 
 Fields are listed as they appear in the editor.
 
-### Meridian header
+### Quarterbound header
 
 Part of the global header or footer; edit it there, not on a page.
 
@@ -105,7 +105,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Disclaimer** *(rich text)* — Small print under the bottom bar: regulatory disclosures, registration details. Leave empty to hide.
 - **Background** *(choice, Ink / Accent band; Style tab)* — Ink = the dark ink band. Accent band = the deep accent colour used for band sections. Both use light text and the light logo.
 
-### Meridian menu
+### Quarterbound menu
 
 - **Menu** *(menu)* — HubSpot navigation menu to display. Edit menus under Settings → Content → Navigation menus.
 - **Max levels** *(number)* — Determines the number of menu tree children that can be expanded in the menu
@@ -122,7 +122,7 @@ Part of the global header or footer; edit it there, not on a page.
     - **Border** *(group)* — Drop-down panel border.
       - **Border** *(border)* — Border around drop-down panels; leave empty for no custom border.
 
-### Meridian button
+### Quarterbound button
 
 - **Button text** *(text)* — Text shown on the button; keep it short (1-3 words).
 - **Button link** *(link)* — Where the button goes: a page, URL, file, email address or CTA. With no link the button shows only in the editor, not on the live page.
@@ -142,7 +142,7 @@ Part of the global header or footer; edit it there, not on a page.
 - **Button link** *(link)* — Where the hero button goes, e.g. a contact page or the #contact section.
 - **Show button icon** *(on/off)* — Arrow (→) after the button label. Off by default: the primary button reads cleaner without it.
 - **Secondary text** *(text)* — Optional second button with an outline, next to the main one. Leave empty to hide.
-- **Secondary link** *(link)* — Where the secondary text link goes. The link is hidden when its text or URL is empty. Meridian Pro's Why choose section is a ready target (#approach).
+- **Secondary link** *(link)* — Where the secondary text link goes. The link is hidden when its text or URL is empty. Quarterbound Pro's Why choose section is a ready target (#approach).
 - **Image** *(image)* — Optional. Shown across the full width below the text, cropped to a wide 21:9 frame — not as a background. A wide landscape photo works best; clear it to show the hero as text only.
 - **Image caption** *(text)* — Optional small caption under the image.
 - **Padding top** *(on/off, Style tab)* — On: space between the header and the hero heading. Off: the heading sits close under the header.
@@ -311,9 +311,9 @@ Part of the global header or footer; edit it there, not on a page.
 - **Note** *(text)* — Small print under the table. Leave empty to hide.
 - Also: **Padding top** and **Padding bottom**, as described under [Shared fields](#shared-fields).
 
-### Meridian post list
+### Quarterbound post list
 
-- **Show thumbnails** *(on/off, Style tab)* — Show the featured image as a small 3:2 thumbnail on the right. Rows without an image keep the same layout. Related posts and reading time under each post come with Meridian Pro.
+- **Show thumbnails** *(on/off, Style tab)* — Show the featured image as a small 3:2 thumbnail on the right. Rows without an image keep the same layout. Related posts and reading time under each post come with Quarterbound Pro.
 - **Show authors** *(on/off)* — Show the author name under the summary.
 - **Feature the first post** *(on/off, Style tab)* — On the first page, show the newest post larger, with its image on half the width.
 - **Show tag filter** *(on/off)* — Show the blog's tags as text links above the list. The current tag is underlined.

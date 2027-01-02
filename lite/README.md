@@ -1,10 +1,10 @@
-# Meridian Lite — user guide
+# Quarterbound Lite — user guide
 
-Meridian Lite is a free HubSpot CMS theme for professional-services firms: accountants, financial
+Quarterbound Lite is a free HubSpot CMS theme for professional-services firms: accountants, financial
 advisers, consultancies and law practices. It is quiet and editorial: serif headings, a calm
 paper background, generous margins and one accent colour.
 
-[Meridian Lite and Meridian Pro](free-vs-pro.md) lists what the paid Meridian Pro adds.
+[Quarterbound Lite and Quarterbound Pro](free-vs-pro.md) lists what the paid Quarterbound Pro adds.
 
 Live demo: https://lite.meridianthemes.com/
 
@@ -18,7 +18,7 @@ Live demo: https://lite.meridianthemes.com/
 4. [Sections and modules](sections-and-modules.md): every ready-made section and every
    module with its fields.
 5. [Questions and troubleshooting](faq.md).
-6. [Meridian Lite and Meridian Pro](free-vs-pro.md): what the free edition includes and what
+6. [Quarterbound Lite and Quarterbound Pro](free-vs-pro.md): what the free edition includes and what
    Pro adds.
 7. [Terms of Service](../terms.md) (licence, support and refunds) and [Privacy Policy](../privacy.md).
 
@@ -34,7 +34,7 @@ Live demo: https://lite.meridianthemes.com/
 | Header layouts | 5 |
 | Footer layouts | 3 |
 
-## How Meridian is built
+## How Quarterbound is built
 
 - **Pages are made of sections.** Each template opens with a set of sections already in
   place. You can reorder, duplicate, hide or delete them, and add more from the
@@ -42,7 +42,7 @@ Live demo: https://lite.meridianthemes.com/
 - **Look lives in theme settings.** Colours, fonts, spacing, corner radius, buttons and
   forms are set once for the whole site under **Edit theme settings**. Modules offer a few named
   options instead of colour pickers (for example a Paper, Tone or Band background). The one
-  exception is the **Meridian menu** module, which keeps HubSpot's menu colour fields.
+  exception is the **Quarterbound menu** module, which keeps HubSpot's menu colour fields.
 - **Header and footer are global.** Edit them once and every page that uses them updates.
 
 ## Support
